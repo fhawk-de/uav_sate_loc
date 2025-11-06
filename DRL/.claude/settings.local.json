@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(python test_refiner_changes.py:*)",
+      "Bash(conda activate:*)",
+      "Bash(/opt/anaconda3/envs/uav_loc/bin/python:*)",
+      "Bash(xargs ls:*)",
+      "Read(//Users/demea13/Desktop/工作/跨视角定位/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
